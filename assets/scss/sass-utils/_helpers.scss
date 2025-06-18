@@ -1,0 +1,41 @@
+
+@import "../sass-utils/mixins";
+
+// Section Heading
+.section-heading {
+  @include section-heading();
+}
+
+
+// Headings
+.heading-h6 {
+  color: $color-pickle;
+  font-size: 14px;
+}
+
+.heading-h2-bs {
+  color: #16213e;
+  margin-top: 10px;
+  line-height: 64px;
+}
+
+.heading-h1-bs {
+  color: #16213e;
+}
+
+// Description Paragraph
+.description-p {
+  font-size: 17px !important;
+  color: #41444b !important;
+  line-height: 28px !important;
+}
+
+// Widget List
+.widget-list-content {
+  max-width: 250px;
+}
+
+// Section Padding
+.section-padding {
+  padding: 80px 0px;
+}

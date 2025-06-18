@@ -1,0 +1,274 @@
+// ===============================
+// Media Queries for Responsive Design
+// ===============================
+
+
+@media only screen and (max-width: 1500px) {
+  .certificates-wrapper .widget h4 {
+    font-size: 23px;
+    font-weight: 600;
+    line-height: 34px;
+  }
+  .certificates-wrapper .widget h2 {
+    font-size: 28px;
+  }
+  .certificates-wrapper .widget p {
+    font-size: 18px;
+    line-height: 28px;
+  }
+  h1 {
+    font-size: 50px;
+  }
+  .testimonial-wrapper{
+    .widget{
+      .clients-widget{
+        .client-slider {
+          padding: 0px 25px;
+          p{
+            font-size: 22px;
+          }
+        }
+      }
+    }
+  }
+  .testimonial-wrapper {
+    .widget h4 {
+      font-size: 30px;
+    }
+  }
+}
+// Extra Large devices (min-width: 1500px)
+@media only screen and (min-width: 1500px) {
+  .container,
+  .container-lg,
+  .container-md,
+  .container-sm,
+  .container-xl,
+  .container-xxl {
+    max-width: 1510px;
+  }
+}
+
+@media only screen and (min-width: 1900px) {
+  .container,
+  .container-lg,
+  .container-md,
+  .container-sm,
+  .container-xl,
+  .container-xxl {
+    max-width: 1710px;
+  }
+}
+
+// X-Large devices (max-width: 1400px)
+@include devices(x-large) {
+  p {
+    font-size: map-get($font-sizes, medium);
+  }
+  h3 {
+    font-size: map-get($font-sizes, xx-large);
+  }
+  h2 {
+    font-size: map-get($font-sizes, xxx-large);
+  }
+  h4 {
+    font-size: map-get($font-sizes, x-large);
+  }
+  .insights-wrapper {
+    .content-widget {
+      padding: 0px 10px;
+    }
+  }
+}
+
+@media only screen and (min-width: 1200px) {
+  .mt-00{
+    margin-top: 0 !important;
+  }
+  .mt-30{
+    margin-top: 30px !important;
+  }
+  .mt-60{
+      margin-top: 60px !important;
+  }
+  .mt-90{
+      margin-top: 90px !important;
+  }
+}
+
+@media only screen and (max-width: 1200px) {
+  .certificates-wrapper{
+    .border-line{
+      &.tab-border-none{
+        &::after{
+          display: none;
+        }
+      }
+    }
+  }
+}
+
+// Large devices (max-width: 1600px)
+@include devices(large) {
+
+}
+
+// Medium devices (max-width: 992px)
+@include devices(medium) {
+  .js-header {
+    .navbar{
+      .main-menu {
+        max-width: 320px;
+        width: 100%;
+        position: fixed;
+        background-color: #060d2d;
+        margin-top: 60px;
+        right: 0;
+        height: 100%;
+        border-left: solid;
+        transform: translateX(100%);
+        transition: all 0.5s ease;
+      }
+      &.open{
+        .main-menu {
+          transform: translateX(0);
+        }
+      }
+    }
+  }
+
+  .insights-wrapper{
+    .content-widget{
+      padding: 100px 150px;
+    }
+  }
+  .offer-wrapper{
+    .widget{
+      .we-offer img {
+        max-width: 500px;
+      }
+    }
+  }
+  .certificates-wrapper{
+    .border-line{
+      &.mobile-border-none{
+        &::after{
+          display: none;
+        }
+      }
+    }
+    .full-border {
+      background-position: center;
+    }
+  }
+}
+
+// Medium devices (min-width: 992px)
+@include devices(medium-up) {
+
+}
+
+// Small devices (max-width: 768px)
+@include devices(small) {
+  h3 {
+    font-size: map-get($font-sizes, x-large);
+  }
+  h2 {
+    font-size: map-get($font-sizes, xx-large);
+  }
+  h1 {
+    font-size: map-get($font-sizes, xxx-large);
+  }
+  .insights-wrapper{
+    .content-widget {
+      padding: 70px 0px;
+    }
+  }
+
+  .certificates-wrapper{
+    .widget{
+      text-align: center;
+    }
+    .border-line{
+      &.sm-mobile-border-none{
+        &::after{
+          display: none;
+        }
+      }
+    }
+  }
+}
+
+// Extra Small devices (max-width: 575.98px)
+@include devices(ex-small) {
+  h1{
+    font-size: 36px;
+  }
+  .partnership-wrapper{
+    .section-heading{
+      h4 {
+        font-size: 26px;
+        text-align: center;
+      }
+    }
+  }
+  .banner-wrapper {
+    .img-widget{
+      &::after {
+        width: 400px;
+        height: 400px;
+      }
+    }
+  }
+  .offer-wrapper {
+    .widget {
+      .content {
+        max-width: 250px;
+        h2{
+          font-size: 20px;
+        }
+        ul{
+          li{
+            font-size: 14px;
+          }
+        }
+      }
+    }
+  }
+  .offer-wrapper {
+    .widget{
+      h5 {
+        font-size: 38px;
+      }
+    }
+  }
+  .insights-wrapper{
+    .content-widget{
+      h3 {
+        font-size: 28px;
+        line-height: 38px;
+      }
+    }
+  }
+  .main-footer{
+    .widget {
+      text-align: center;
+    }
+  }
+  .main-footer {
+    .footer-btm{
+      text-align: center;
+    }
+  }
+}
+
+
+@media only screen and (max-width: 400px) {
+  h1 {
+    font-size: 28px;
+  }
+}
+
+
+@import "sass-utils/variables";
+@import "sass-utils/mixins";

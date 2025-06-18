@@ -1,0 +1,56 @@
+// Application Color Profiles
+// Description: Set all application-wide color definitions here
+
+// Endpoints
+$color-white: #ffffff;
+$color-black: #000000;
+
+// Grayscale Colors
+$color-light-grey: #f5f5f5;
+$color-mid-grey: #d7dada;
+$color-dark-grey: #41444b;
+$color-link-default: #2494EA;
+$color-gray: #323232;
+
+
+// Background Colors
+$background-primary: #ffffff !default;
+$background-dark: #00395c !default; // Uncomment if needed
+$background-blue-dark: $background-primary !default;
+$background-pickle: #2494EA !default;
+
+// Text Colors
+$color-text-primary: $color-dark-grey;
+$color-text-light: $color-white;
+
+// Default Color
+$color-default: $color-dark-grey;
+
+// Shadow Colors
+$color-shadow-images: #d8d8d8 !default;
+
+// Brand Colors
+$color-primary: $background-primary !default;
+$color-primary-dark: $background-primary !default;
+$color-pickle: $background-pickle !default;
+$color-link-primary: #00ff00;
+$color-link-hover: darken($color-link-primary, 10%);
+
+// Additional Colors
+$color-red: #e54b4b;
+$color-black-dark: #0a0908;
+
+// Opacity Variations
+$color-white-opacity: rgba($color-white, 0.8);
+$color-white-opacity-light: rgba($color-white, 0.5);
+$color-white-opacity-lighter: rgba($color-white, 0.3);
+$color-white-opacity-lightest: rgba($color-white, 0.1);
+
+// Flat UI Color Swatches (http://designmodo.github.io/Flat-UI) - Commented out for clarity
+// $color-blue: #065bc8;
+// $color-gold: #b99769;
+// $color-heading: #242424;
+// $color-gray-light: #cecece;
+// $color-gray-lighter: #aeaeae;
+
+// Typography

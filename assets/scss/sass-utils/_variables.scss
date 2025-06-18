@@ -1,0 +1,151 @@
+/**
+ * Variables
+ * =================================
+ * - Typography
+ * - Breakpoints
+ * - Paths
+ * - Layout & Grid
+ * - App-specific
+ */
+
+/* stylelint-disable indentation */
+
+// ===============================
+// Typography
+// ===============================
+
+$font-sizes: (
+  small: 14px,
+  base: 16px,
+  medium: 18px,
+  large: 24px,
+  x-large: 30px,
+  xx-large: 34px,
+  xxx-large: 45px,
+  huge: 60px
+);
+
+$overlay-background--transparent-white: transparentize(#ffffff, 0.2);
+
+
+$font-size-base: 0;
+$font-size-base-px: $font-size-base * 1px;
+$font-size-base-narrow: $font-size-base - 2;
+$font-size-base-narrow-px: $font-size-base-narrow * 1px;
+
+$leading-base: 1.4;
+$line-height-base: round($font-size-base * $leading-base); // 20 * 1.4
+$baseline: $line-height-base * 1px;
+
+$type-scale: 1.25; // Major third
+
+
+
+$font-family-Open-Sans: "Open Sans", sans-serif;
+$font-family-Poppins: "Poppins", sans-serif;
+$font-family-Oswald:  "Oswald", sans-serif;
+$font-size-60: 58px;
+$font-size-44: 2.75rem;
+$font-size-16: 1rem;
+$font-weight-400: 400;
+$font-weight-600: 600;
+$font-weight-500: 500;
+$line-height-normal: 1.5;
+$font-size-40: 40px;
+$font-size-34: 34px;
+$font-size-22: 22px;
+$font-size-18: 18px;
+$color-primary-dark: #333; 
+$mb-60: 60px;
+
+
+$type: (
+  micro: ko-ms(-2),
+  small: ko-ms(-1),
+  base: ko-ms(0),
+  mid: ko-ms(1),
+  large: ko-ms(2),
+  jumbo: ko-ms(3)
+);
+
+// Font weights
+$font-weights: (
+  bold: bold,
+  600: 600,
+  500: 500,
+  400: 400,
+);
+
+// Font families
+$font-family-headings: $font-family-Open-Sans; // Headings inherit the Roboto font
+$line-height-headings: 1.1;
+
+// ===============================
+// Breakpoints
+// ===============================
+$breakpoints: (
+  ex-small: 575.98px,
+  small: 767.98px,
+  medium: 991.98px,
+  medium-up: 992px,
+  large: 1600px,
+  x-large: 1399.98px,
+  md-large: 1200px
+);
+
+// ===============================
+// Layout & Grid
+// ===============================
+$layout: (
+  margin: 0, // Space outside the grid
+  max-width: 1000px, // Max width of the layout
+  min-width: 960px, // Min width for layout in <IE9
+  max-width-huge: 1100px,
+  min-width-huge: 1100px, // Min width for layout in <IE9
+);
+
+$responsive-grid-sizes: true; // Enable/disable grid sizes for each breakpoint
+$use-legacy-grid: true; // Enable/disable legacy grid classes for older browsers
+
+// ===============================
+// Path Variables
+// ===============================
+$img-path: "/assets/images"; // Base path for images
+
+// ===============================
+// Margin Variables
+// ===============================
+$spacing: (
+  mb: 60px,
+  mt: 60px,
+  ml: 60px,
+  mr: 60px,
+);
+
+// ===============================
+// Padding Variables
+// ===============================
+$padding: (
+  pb: 80px,
+  pt: 80px,
+  pl: 80px,
+  pr: 80px,
+  ptb: 80px,
+  plr: 0,
+);
+
+// ===============================
+// Z-index Variables
+// ===============================
+$z-index: (
+  low: 10,
+  mid: 100,
+  high: 1000,
+);
+
+// ===============================
+// App-specific Variables
+// ===============================
+$default-transition-timing: cubic-bezier(0.77, 0, 0.175, 1);
+$default-transition-duration: 300ms;
+$default-transition: all $default-transition-duration $default-transition-timing;

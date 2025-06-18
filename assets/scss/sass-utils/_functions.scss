@@ -1,0 +1,23 @@
+// Padding Variables
+// Description: Define standard padding values for consistent spacing throughout the application.
+
+// Zero Padding
+$padding-0: 0;
+
+// Padding of 80px
+$padding-80: 80px;
+
+// Individual Padding Values
+$padding-top-80: $padding-80;      // Padding top 80px
+$padding-bottom-80: $padding-80;   // Padding bottom 80px
+$padding-left-80: $padding-80;     // Padding left 80px
+$padding-right-80: $padding-80;    // Padding right 80px
+
+$padding-top-0: $padding-0;        // Padding top 0px
+$padding-bottom-0: $padding-0;     // Padding bottom 0px
+$padding-left-0: $padding-0;       // Padding left 0px
+$padding-right-0: $padding-0;      // Padding right 0px
+
+// Combined Padding
+$padding-top-bottom-80: $padding-80; // Combined vertical padding 80px
+$padding-left-right-0: $padding-0;    // Combined horizontal padding 0px

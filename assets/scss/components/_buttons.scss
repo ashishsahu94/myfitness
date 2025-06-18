@@ -1,0 +1,105 @@
+/**
+ * Buttons
+ * =================================
+ * - Associated Button Variables
+ * - Base button styling
+ * – Button Modifiers
+ * 	 – btn--primary
+ *   – btn--block
+ */
+
+ @import "../sass-utils/colors";
+
+ /**
+  * Define associated Button variables
+  */
+ $btn-borderRadius: 0px;
+ $btn-white-bgColor: $color-white;
+ $btn-default-bgColor: $color-pickle;
+ $btn-primary-bgColor: $color-link-default;
+ $btn-blue-bgColor: $background-blue-dark;
+ 
+ $btn-white-bgColor--highlight: darken($btn-white-bgColor, 10%);
+ $btn-default-bgColor--highlight: darken($btn-default-bgColor, 10%);
+ $btn-primary-bgColor--highlight: darken($btn-primary-bgColor, 10%);
+ $btn-blue-bgColor--highlight: darken($btn-blue-bgColor, 10%);
+ 
+ // Mixin for button styles
+ @mixin button-styles($bgColor, $highlightColor, $color) {
+   background-color: $bgColor;
+   color: $color;
+   transition: all 0.5s ease;
+ 
+   &:hover,
+   &:active,
+   &:focus {
+     background-color: $highlightColor;
+   }
+ 
+   &:focus {
+     outline: 2px solid $color-primary-dark; // Custom focus outline
+   }
+ }
+ 
+ /**
+  * Base button styles
+  */
+ .btn {
+   display: inline-block;
+   vertical-align: middle;
+   white-space: nowrap;
+   font-size: 20px;
+   cursor: pointer;
+   border: none;
+   margin: 0;
+   line-height: 2.5;
+   height: 54px;
+   padding: 2px 20px 2px 0px;
+   overflow: visible;
+   text-align: center;
+   border-radius: $btn-borderRadius;
+   user-select: none;
+   position: relative;
+  z-index: 9;
+  color: #ffffff;
+   
+  transition: all 0.5s ease;  &::after{
+    position: absolute;
+    content: '';
+    height: 100%;
+    @include button-styles($btn-default-bgColor, $btn-default-bgColor--highlight, #fff);
+    width: 50px;
+    right: 0;
+    z-index: -1;
+    top: 0;
+  }
+  &:hover{
+    color: #ffffff;
+    padding: 2px 20px;
+    &::after{
+      width: 100%;
+    }
+  }
+   &.disabled,
+   &[disabled] {
+     cursor: default;
+     background-image: none;
+     opacity: 0.5;
+   }
+
+ }
+ 
+ // Set the primary button styles
+ .btn--primary {
+   @include button-styles($btn-primary-bgColor, $btn-primary-bgColor--highlight, #fff);
+ }
+ 
+ // Specificity overrides
+ input[type="submit"],
+ input[type="reset"],
+ input[type="button"] {
+   &.btn--block {
+     width: 100%;
+   }
+ }
+ 

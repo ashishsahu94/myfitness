@@ -1,0 +1,101 @@
+@import "colors";
+@import "variables";
+
+// Box Shadow Images Mixin
+@mixin box-shadow-images($x-axis: 0, $y-axis: 2px, $blur: 15px, $border: 0, $color: $color-shadow-images) {
+  box-shadow: $x-axis $y-axis $blur $border $color;
+}
+
+// Background Mixins
+@mixin background-transparent-primary($color: $color-background--transparent) {
+  background-color: $color !important;
+}
+
+$color-background--transparent: transparentize($background-blue-dark, 0.1);
+
+@mixin background-primary($color: $background-primary) {
+  background-color: $color;
+}
+
+@mixin background-blue-dark($color: $background-blue-dark) {
+  background-color: $color;
+}
+
+@mixin background-transparent-overlay-white($color: $overlay-background--transparent-white) {
+  background-color: $color;
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  z-index: -1;
+}
+
+
+// Section Heading Mixin
+@mixin section-heading {
+  margin-bottom: $mb-60;
+  text-align: center;
+
+  h6 {
+    font-size: 14px;
+    color: $color-pickle;
+  }
+
+  h2 {
+    color: #16213e;
+  }
+}
+
+// Responsive Devices Mixin
+@mixin devices($breakpoint) {
+  // X-Small devices (portrait phones, less than 576px)
+  @if $breakpoint == ex-small {
+    @media only screen and (max-width: 575.98px) {
+      @content;
+    }
+  }
+
+  // Small devices (landscape phones, less than 768px)
+  @if $breakpoint == small {
+    @media only screen and (max-width: 767.98px) {
+      @content;
+    }
+  }
+
+  // Medium devices (tablets, less than 992px)
+  @if $breakpoint == medium {
+    @media only screen and (max-width: 991.98px) {
+      @content;
+    }
+  }
+
+  // Medium devices (tablets, min 992px and up)
+  @if $breakpoint == medium-up {
+    @media only screen and (min-width: 991.98px) {
+      @content;
+    }
+  }
+
+  // Large devices (desktops, less than 1600px)
+  @if $breakpoint == large {
+    @media only screen and (max-width: 1600px) {
+      @content;
+    }
+  }
+
+  // X-Large devices (large desktops, less than 1400px)
+  @if $breakpoint == x-large {
+    @media only screen and (max-width: 1399.98px) {
+      @content;
+    }
+  }
+
+  // Medium Large devices (less than 1200px)
+  @if $breakpoint == md-large {
+    @media only screen and (max-width: 1200px) {
+      @content;
+    }
+  }
+}

@@ -1,0 +1,100 @@
+/**
+ * assignment reset
+ * =================================
+ * We use normalize.css for the bulk of our 'reset'
+ */
+
+html {
+    box-sizing: border-box;
+
+    & * {
+        box-sizing: inherit;
+    }
+}
+
+body,
+button,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+input,
+nav,
+select,
+textarea,
+ul,
+ol,
+dl {
+    margin: 0;
+    padding: 0;
+}
+
+/*********
+  hovers
+ ********/
+
+a,
+button,
+input[type="submit"] {
+    &:hover {
+        cursor: pointer;
+        color: #2494EA;
+    }
+    
+    &:active {
+        transform: scale(0.95); // Optional
+    }
+
+    transition: color 0.15s ease-in-out, 
+                background-color 0.15s ease-in-out, 
+                border-color 0.15s ease-in-out,
+                box-shadow 0.15s ease-in-out;
+}
+
+/**************
+  decorations
+ *************/
+
+a,
+button,
+input,
+select,
+textarea {
+    background: none;
+    color: inherit;
+    border: none;
+    text-transform: none;
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.quick-enquiry-btn {
+    background-color: #2495eb;
+    padding: 10px 10px;
+    border-radius: 5px;
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+    color: #fff;
+    line-height: 18px;
+    display: flex;
+    gap: 15px;
+    position: fixed;
+    top: 20%;
+    right: 0;
+    z-index: 999;
+    transition: all 0.5s ease;
+    &:hover{
+        color: #ffffff;
+        background-color: #1d74b7;
+
+    }
+}
+
+@import "../sass-utils/variables";

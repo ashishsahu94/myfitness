@@ -1,0 +1,463 @@
+@import "../sass-utils/mixins";
+@import "../sass-utils/functions";
+
+
+@mixin animation($name, $duration, $timing, $iteration) {
+  animation: #{$name} #{$duration} #{$timing} #{$iteration};
+}
+
+// BANNER SCSS
+
+.banner-wrapper{
+  background-color: #070D2D;
+	z-index: 99;
+  position: relative;
+	overflow: hidden;
+	.widget{
+		p{
+			color: #FFFFFF;
+			font-weight: 200;
+			font-size: 20px;
+		}
+	}
+	.img-widget{
+		position: relative;
+		z-index: 9;
+		.polygon{
+			position: absolute;
+			left: 0;
+			top: 0;
+			@include animation(gooey, 100s, linear, infinite);
+			z-index: -1;
+		}
+		&::after{
+			position: absolute;
+			content: '';
+			background-color: rgb(255 255 255 / 4%);
+			border-radius: 42% 58% 70% 30% / 45% 45% 55% 55%;
+			width: 600px; 
+			height: 600px;
+			@include animation(morph, 3s, linear, infinite);
+			transform-style: preserve-3d;
+			outline: 1px solid transparent;
+			will-change: border-radius;
+			left: 0;
+			top: 0;
+		}
+	}
+}
+// BANNER SCSS END
+
+// CERTIFICATES SCSS
+
+.certificates-wrapper{
+	position: relative;
+	z-index: 9;
+	.full-border{
+		border: solid 1px rgb(255 255 255 / 22%);
+		background-size: cover;
+	}
+	&::after{
+		position: absolute;
+		content: '';
+		background-color: #070D2D;
+		height: 50%;
+		width: 100%;
+		top: 0;
+		left: 0;
+		z-index: -1;
+	}
+	.widget{
+		padding: 20px 20px;
+		height: 100%;
+		h2{
+			font-size: 36px;
+			letter-spacing: 0.5px;
+			font-weight: 600;
+		}
+		p{
+			font-size: 22px;
+			margin-bottom: 0;
+			letter-spacing: 0.26px;
+			line-height: 38px;
+		}
+		h4{
+			font-size: 26px;
+			font-weight: 600;
+			line-height: 45px;
+		}
+	}
+	.border-line{
+		position: relative;
+		&::after{
+			position: absolute;
+			content: '';
+			top: 0;
+			right: 0;
+			height: 100%;
+			background-color: rgb(255 255 255 / 22%);
+			width: 0.5px;
+		}
+	}
+}
+// CERTIFICATES SCSS END
+
+// OFFER SCSS
+
+.offer-wrapper {
+	background-color: #DFDFDF;
+	.widget{
+		background-size: cover;
+		position: relative;
+		min-height: 323px;
+		h5{
+			color: #000;
+			font-size: 48px;
+			padding: 30px 40px 35px 40px;
+			text-align: center;
+			font-weight: 300;	
+		}
+		.content {
+			z-index: 99;
+			position: relative;
+			background-color: rgb(36 148 234 / 60%);
+			max-width: 340px;
+			left: 20px;
+			padding: 0px 30px;
+			top: -10px;
+			.sm-btn {
+				position: absolute;
+				right: -72px;
+				width: 72px;
+				height: 72px;
+				text-align: center;
+				background-color: rgb(0 0 0 / 55%);
+				bottom: 0;
+				color: #fff;
+				padding: 7px 10px;
+				font-size: 12px;
+				&:hover{
+					background-color: #2494EA;
+				}
+			}
+			h2{
+				font-size: 30px;
+				font-weight: 300;
+				position: relative;
+				&::after{
+					position: absolute;
+					content: '';
+					width: 60%;
+					background-color: #FFFFFF;
+					height: 1px;
+					right: -10.5%;
+					bottom: 0;
+				}
+				&::before{
+					position: absolute;
+					content: "";
+					width: 10px;
+					height: 10px;
+					background-color: #FFFFFF;
+					left: 50.5%;
+					bottom: -4px;
+					border-radius: 50%;
+				}
+			}
+			ul{
+				li{
+					color: $color-white;
+				}
+			}
+			&::before{
+				position: absolute;
+				content: "";
+				width: 0;
+				height: 0;
+				border-left: 0px solid transparent;
+				border-right: 11px solid transparent;
+				border-bottom: 11px solid #000000;
+				right: -11px;
+				top: 0;
+			}
+		}
+		&.imagesbg02{
+			.content{
+				background-color: rgb(255 201 26 / 60%);
+				top: auto;
+				bottom: -10px;
+				position: absolute;
+				.sm-btn{
+					top: 0;
+				}
+				&::before{
+					bottom: 0;
+					top: auto;
+					border-left: 0px solid transparent;
+					border-right: 11px solid transparent;
+					border-top: 11px solid #000000;
+					border-bottom: 0;
+				}
+			}
+			&::after{
+				position: absolute;
+				content: '';
+				background: linear-gradient(128deg, rgb(108 0 75 / 70%), rgb(255 146 0 / 70%));
+				top: 0;
+				left: 0;
+				z-index: 9;
+				width: 100%;
+				height: 100%;
+			}
+		}
+	}
+}
+
+// OFFER SCSS END
+
+// BLOG SCSS
+
+.blog-wrapper{
+	.section-heading{
+		text-align: end;
+    display: flex;
+    align-items: end;
+    justify-content: end;
+		h4{
+			color: #000;
+			display: inline-block;
+			background-color: #DFDFDF;
+			background-image: url("#{$img-path}/dots.svg");
+			padding: 50px 20px 20px 20px;
+			background-repeat: no-repeat;
+			background-size: 85%;
+		}
+		a.sm-btn{
+			background-color: #2494EA;
+			padding: 4px;
+			width: 70px;
+			display: inline-block;
+			text-align: center;
+			color: #fff;
+			font-size: 14px;
+		}
+	}
+	.widget{
+		h3{
+			color: $color-gray;
+			font-size: 24px;
+		}
+		p{
+			color: $color-gray;
+			font-size: 18px;
+			letter-spacing: 0.4px;
+			line-height: 30px;
+		}
+	}
+}
+
+// BLOG SCSS END
+
+
+// PARTNERSHIP SCSS
+
+.partnership-wrapper{
+  background-color: #F2F2F2;
+  padding: 40px 0px;
+  .section-heading{
+    margin-bottom: 40px;
+    h4{
+      color: #323232;
+      font-size: 40px;
+    }
+  }
+  .partnership-logo {
+    .slick-track{
+      display: flex;
+      align-items: center;
+      .item {
+				text-align: center;
+				display: flex;
+				align-items: center;
+				justify-content: center;
+        img {
+          max-width: 200px;
+        }
+      }
+    }  
+  }
+}
+
+// PARTNERSHIP SCSS
+
+// INSIGHT SCSS
+
+.insights-wrapper{
+  background-color: #000000;
+  .content-widget{
+    padding: 0px 150px;
+    h4{
+      color: #93D522;
+      font-size: 24px;
+      font-family: $font-family-Oswald;
+    }
+    h3{
+      font-family: $font-family-Oswald;
+      letter-spacing: 0.8px;
+      font-size: 40px;
+      line-height: 56px;
+    }
+    p{
+      color: #FFFFFF;
+      line-height: 30px;
+    }
+  }
+}
+
+// INSIGHT SCSS END
+
+// TESTIMONIAL SCSS
+
+.testimonial-wrapper{
+  .widget{
+    h4{
+      font-size: 38px;
+      color: #000000;
+      font-weight: 400;
+      margin-bottom: 30px;
+    }
+    .clients-widget{
+      background-color: #F2F2F2;
+      .client-slider{
+        padding: 0px 50px;
+        margin-top: -50px;
+        p{
+          color: #000000;
+          font-size: 24px;
+          font-weight: 300;
+        }
+        .client-name{
+          text-align: end;
+          h3{
+            font-size: 30px;
+            color: #2494EA;
+            font-family: $font-family-Oswald;
+          }
+          p{
+            font-size: 20px;
+          }
+        }
+      }
+      .slick-arrow{
+        right: 20px;
+        top: -70px;
+        left: auto;
+        border: solid 1px #3b3b3b;
+        color: #3b3b3b;
+        font-size: 20px;
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        padding: 10px;
+        &::before{
+          display: none;
+        }
+        &:hover{
+          background-color: #2494EA;
+          border: solid 1px #ffffff;
+        color: #ffffff;
+        }
+        &:active{
+          transform: translate(0, -50%);
+        }
+      }
+      .slick-prev{
+        right: 120px;
+      }
+    }
+    .location-widget{
+      .widget{
+        position: relative;
+        overflow: hidden;
+        .location-heading{
+          position: absolute;
+          bottom: 0;
+          width: 100%;
+          left: 0;
+          background-color: rgb(0 0 0 / 68%);
+          -webkit-transition: .3s ease-in-out;
+          transition: .3s ease-in-out;
+          h3{
+            text-align: center;
+            padding: 10px 0px;
+            font-size: 28px;
+            font-weight: 400;
+          }
+        }
+        .content{
+          background-color: rgba(36, 148, 234, 0.63);
+          position: absolute;
+          bottom: -100px;
+          right: -100%;
+          max-width: 300px;
+          padding: 20px 20px;
+          -webkit-transition: .3s ease-in-out;
+          transition: .3s ease-in-out;
+          h4{
+            color: #ffffff;
+            margin-bottom: 10px;
+            font-size: 26px;
+          }
+        }
+        &:hover{
+          .content{
+            right: 0;
+            bottom: 0;
+          }
+          .location-heading{
+            bottom: -100%;
+          }
+        }
+      }
+    }
+  }
+}
+
+// TESTIMONIAL SCSS
+
+
+@keyframes gooey {
+	0%{
+		 transform: rotate(0deg);
+		}
+ 100%{
+		 transform: rotate(360deg);
+		}
+ }
+
+@keyframes morph{
+  0%,100%{
+  border-radius: 42% 58% 70% 30% / 45% 45% 55% 55%;
+    transform: translate3d(0,0,0) rotateZ(0.01deg);
+  }
+  34%{
+      border-radius: 70% 30% 46% 54% / 30% 29% 71% 70%;
+    transform:  translate3d(0,5px,0) rotateZ(0.01deg);
+  }
+  50%{
+    opacity: .89;
+    transform: translate3d(0,0,0) rotateZ(0.01deg);
+  }
+  67%{
+    border-radius: 100% 60% 60% 100% / 100% 100% 60% 60% ;
+    transform: translate3d(0,-3px,0) rotateZ(0.01deg);
+  }
+}
+
+@keyframes fadeIn{
+  100%{
+    transform: scale(1.03);
+    opacity: 0;
+  }
+}
+
